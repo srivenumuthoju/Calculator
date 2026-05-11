@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator</title>
+</head>
+<body>
+    <div class="calculator-body">
+        <h1>Calculator</h1>
+    <div class="calculator">
+        <input type="text" id="display" disabled>
+        <div class="buttons">
+            <button onclick="addToDisplay('AC')" class="operations">AC</button>
+            <button onclick="addToDisplay('DEL')" class="operations">DEL</button>
+            <button onclick="addToDisplay('+/-')" class="operations">+/-</button>
+            <button onclick="addToDisplay('/')" class="operations">/</button>
+            <button onclick="addToDisplay('7')" class="numbers">7</button>
+            <button onclick="addToDisplay('8')" class="numbers">8</button>
+            <button onclick="addToDisplay('9')" class="numbers">9</button>
+            <button onclick="addToDisplay('*')" class="operations">*</button>
+            <button onclick="addToDisplay('4')" class="numbers">4</button>
+            <button onclick="addToDisplay('5')" class="numbers">5</button>
+            <button onclick="addToDisplay('6')" class="numbers">6</button>
+            <button onclick="addToDisplay('-')" class="operations">-</button>
+            <button onclick="addToDisplay('1')" class="numbers">1</button>
+            <button onclick="addToDisplay('2')" class="numbers">2</button>
+            <button onclick="addToDisplay('3')" class="numbers">3</button>
+            <button onclick="addToDisplay('+')" class="operations">+</button>
+            <button onclick="addToDisplay('%')" class="operations">%</button>
+            <button onclick="addToDisplay('0')" class="numbers">0</button>
+            <button onclick="addToDisplay('.')" class="operations">.</button>
+            <button onclick="calculate()" class="operations">=</button>
+        </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
